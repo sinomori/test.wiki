@@ -33,3 +33,5 @@ default-character-set=utf8
 
 [mysqld]
 character-set-server=utf8
+
+#MySQLサービス停止
