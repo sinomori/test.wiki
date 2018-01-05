@@ -18,3 +18,18 @@ $ nkf -w wakaran.txt > utf-8.txt （文字コードを自動判別してUTF-8に
 $ nkf -S -e sjis.txt > eucjp.txt （Shift_JISからEUCに変換）
 $ nkf -g wakaran.txt             （文字コードを自動判別して文字コード名を出力）
 詳しくは、nkfのmanページをman nkfコマンドで参照してください。
+
+# MySQL UTF8セット
+/etc/mysql
+mysql.cnf
+[client]
+default-character-set=utf8
+
+[mysql]
+default-character-set=utf8
+
+[mysqldump]
+default-character-set=utf8
+
+[mysqld]
+character-set-server=utf8
