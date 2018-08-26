@@ -1,4 +1,8 @@
 # 設定
+##謎
+character_set_database
+が変わらない
+
 ## 文字コードの調べ方
 show variables like '%char%';
 
