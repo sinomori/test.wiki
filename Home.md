@@ -34,17 +34,17 @@ default-character-set=utf8
 [mysqld]
 character-set-server=utf8
 
-#MySQLサービス停止
+# MySQLサービス停止
 
 # Dockerのコマンド
-##bash
+## bash
 docker exec -it mysql bash
-##停止
+## 停止
 docker stop
-##開始
-###未作成なら作成しバックグラウンド実行
+## 開始
+### 未作成なら作成しバックグラウンド実行
 docker-compose up -d mysql
-###作成済みを実行
+### 作成済みを実行
 docker-compose start
 
 #Dockerのmysql
