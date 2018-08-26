@@ -10,3 +10,9 @@ mysql --user=root --password=pass
 
 ## 文字コードなどの設定
 status
+
+## 文字コード
+カラム毎に文字コードが設定されている。
+テーブルDefaultを変えても、反映されていない場合がある。
+ALTER TABLE id_country CHARSET=utf8;
+ALTER TABLE id_country CONVERT TO CHARACTER SET utf8;
