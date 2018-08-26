@@ -37,7 +37,15 @@ character-set-server=utf8
 #MySQLサービス停止
 
 # Dockerのコマンド
+##bash
 docker exec -it mysql bash
+##停止
+docker stop
+##開始
+###未作成なら作成しバックグラウンド実行
+docker-compose up -d mysql
+###作成済みを実行
+docker-compose start
 
 #Dockerのmysql
 /etc/mysql/conf.d　配下にある*.cnfを読み込んで開始する。
