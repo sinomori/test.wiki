@@ -44,6 +44,10 @@ docker exec -it mysql bash
 docker stop
 ### そしてコンテナを削除
 docker down
+## 作成
+docker build 
+### 作成テスト
+docker build -t mysql.
 ## 開始
 ### 未作成なら作成しバックグラウンド実行
 docker-compose up -d mysql
