@@ -17,6 +17,8 @@ status
 ALTER TABLE id_country CHARSET=utf8;
 ALTER TABLE id_country CONVERT TO CHARACTER SET utf8;
 
+https://qiita.com/yukiyoshimura/items/d44a98021608c8f8a52a
+
 ## テーブルデータの削除
 delete from table_name
 
