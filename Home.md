@@ -40,7 +40,10 @@ character-set-server=utf8
 ## bash
 docker exec -it mysql bash
 ## 停止
+### 停止
 docker stop
+### そしてコンテナを削除
+docker down
 ## 開始
 ### 未作成なら作成しバックグラウンド実行
 docker-compose up -d mysql
