@@ -47,6 +47,6 @@ docker-compose up -d mysql
 ### 作成済みを実行
 docker-compose start
 
-#Dockerのmysql
+# Dockerのmysql
 /etc/mysql/conf.d　配下にある*.cnfを読み込んで開始する。
 
