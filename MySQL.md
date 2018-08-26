@@ -1,5 +1,5 @@
 # 設定
-##謎
+## 謎
 character_set_database
 が変わらない
 
