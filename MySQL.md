@@ -16,3 +16,10 @@ status
 テーブルDefaultを変えても、反映されていない場合がある。
 ALTER TABLE id_country CHARSET=utf8;
 ALTER TABLE id_country CONVERT TO CHARACTER SET utf8;
+
+## テーブルデータの削除
+delete from table_name
+
+## 文字列の結合
+「||」と「+」は使えない。前者は演算子にあたる。
+CONCAT('','','')を使用
