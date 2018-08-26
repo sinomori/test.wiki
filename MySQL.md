@@ -30,3 +30,16 @@ create temporary table hope_work_place_abroad(
 		can_pano varchar(15),
 		hope_work_place_abroad varchar(128)
 );
+
+
+カーソルは、SELECTの戻り値のポインタ的なもので、cursor型として定義します。
+「DECLARE cr1 cursor FOR」の後に、そのカーソルで呼び出したいSQLを記述します。
+「DECLARE continue handler FOR not found SET eod = 1;」は、カーソル呼び出しの際に、データが存在しなくなったら変数eodに1をセットするというhandlerを定義します。これでSELECTが終了したかどうかを判定します。
+カーソルのDECLAREは通常変数のDECLAREの後に定義する必要があります。
+    DECLARE cr1 cursor FOR SELECT a, b FROM test_table;
+    DECLARE out_c int;
+
+のようにしてしまうと、
+ERROR 1337 (42000): Variable or condition declaration after cursor or handler declaration
+
+というエラーになります
