@@ -35,3 +35,10 @@ default-character-set=utf8
 character-set-server=utf8
 
 #MySQLサービス停止
+
+# Dockerのコマンド
+docker exec -it mysql bash
+
+#Dockerのmysql
+/etc/mysql/conf.d　配下にある*.cnfを読み込んで開始する。
+
