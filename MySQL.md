@@ -23,3 +23,10 @@ delete from table_name
 ## 文字列の結合
 「||」と「+」は使えない。前者は演算子にあたる。
 CONCAT('','','')を使用
+
+## 一時テーブル
+DROP TABLE IF EXISTS hope_work_place_abroad;
+create temporary table hope_work_place_abroad(
+		can_pano varchar(15),
+		hope_work_place_abroad varchar(128)
+);
