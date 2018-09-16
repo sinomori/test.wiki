@@ -1,3 +1,8 @@
+# laradockの使い方
+https://qiita.com/tdkn/items/b8aa24cca0ba2904f8e7
+https://qiita.com/niisan-tokyo/items/d4485b8bb4fbfcfcc6be
+https://tadaken3.hatenablog.jp/entry/laradock-laravel
+
 # できなかったこと
 my.confのコピーして文字コードの変更
 
