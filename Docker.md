@@ -1,3 +1,6 @@
+#Docker for Windowsの入れ方
+https://blog.ipswitch.com/jp/creating-your-first-windows-container-with-docker-for-windows
+
 # laradockの使い方
 https://qiita.com/tdkn/items/b8aa24cca0ba2904f8e7
 
