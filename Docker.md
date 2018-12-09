@@ -1,4 +1,18 @@
-#Docker for Windowsの入れ方
+# apacheのエラー
+PS D:\laravel\laradock> docker-compose up -d apache2
+laradock_docker-in-docker_1 is up-to-date
+laradock_workspace_1 is up-to-date
+laradock_php-fpm_1 is up-to-date
+Recreating laradock_apache2_1 ... error
+
+ERROR: for laradock_apache2_1  Cannot start service apache2: driver failed programming external connectivity on endpoint laradock_apache2_1 (d9a1984b5b47962b05f65569d0711b9b9ce87dd71b1585172e05f39da9c358e0): Error starting userland proxy: Bind for 0.0.0.0:80: unexpected error Permission denied
+
+ERROR: for apache2  Cannot start service apache2: driver failed programming external connectivity on endpoint laradock_apache2_1 (d9a1984b5b47962b05f65569d0711b9b9ce87dd71b1585172e05f39da9c358e0): Error starting userland proxy: Bind for 0.0.0.0:80: unexpected error Permission denied
+ERROR: Encountered errors while bringing up the project.
+
+→.envのポートを空いているポートへ8000など
+
+# Docker for Windowsの入れ方
 https://blog.ipswitch.com/jp/creating-your-first-windows-container-with-docker-for-windows
 
 # laradockの使い方
