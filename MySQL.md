@@ -1,4 +1,5 @@
 # 設定
+https://qiita.com/yamazaki/items/d9d3c56f8058ec1e5f65
 ## 謎
 character_set_database
 が変わらない
