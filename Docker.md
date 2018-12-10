@@ -1,3 +1,8 @@
+# 最初にやっておくこと
+* SQLとLaravelの文字コード設定
+* Apacheのぶつからないポート8000とか
+* MySQLのユーザー名パスワード設定
+
 # apacheのエラー
 PS D:\laravel\laradock> docker-compose up -d apache2
 laradock_docker-in-docker_1 is up-to-date
