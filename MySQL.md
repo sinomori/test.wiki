@@ -1,3 +1,6 @@
+# WorkBenchのショートカットキー
+https://programmingnavi.com/666/#1SQL
+
 # 設定
 https://qiita.com/yamazaki/items/d9d3c56f8058ec1e5f65
 ## 謎
