@@ -48,7 +48,7 @@ docker-compose up -d mysql
 ### 作成済みを実行
 docker-compose start
 
-##Dockerでのphp artisan
+## Dockerでのphp artisan
 `PS D:\laravel\site> docker exec -it laradock_workspace_1 bash
 root@1df4fc02af12:/var/www# ls
 laradock  my_app_old  site
