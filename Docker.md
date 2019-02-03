@@ -49,17 +49,17 @@ docker-compose up -d mysql
 docker-compose start
 
 ## Dockerでのphp artisan
-`PS D:\laravel\site> docker exec -it laradock_workspace_1 bash
-root@1df4fc02af12:/var/www# ls
-laradock  my_app_old  site
-root@1df4fc02af12:/var/www# cd site
-root@1df4fc02af12:/var/www/site# ls
-app        composer.json  database      phpunit.xml  resources   storage  webpack.mix.js
-artisan    composer.lock  nbproject     public       routes      tests
-bootstrap  config         package.json  readme.md    server.php  vendor
-root@1df4fc02af12:/var/www/site# php artisan make:provider HelloServiceProvider
-Provider created successfully.
-root@1df4fc02af12:/var/www/site#`
+`PS D:\laravel\site> docker exec -it laradock_workspace_1 bash`
+`root@1df4fc02af12:/var/www# ls`
+`laradock  my_app_old  site`
+`root@1df4fc02af12:/var/www# cd site`
+`root@1df4fc02af12:/var/www/site# ls`
+`app        composer.json  database      phpunit.xml  resources   storage  webpack.mix.js`
+`artisan    composer.lock  nbproject     public       routes      tests`
+`bootstrap  config         package.json  readme.md    server.php  vendor`
+`root@1df4fc02af12:/var/www/site# php artisan make:provider HelloServiceProvider`
+`Provider created successfully.`
+`root@1df4fc02af12:/var/www/site#`
 
 # Dockerのmysql
 /etc/mysql/conf.d　配下にある*.cnfを読み込んで開始する。
