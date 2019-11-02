@@ -5,9 +5,9 @@ MYSQL_USER<br>
 MYSQL_PASSWORD<br>
 MYSQL_ROOT_PASSWORD<br>
 ポート<br>
-3306<br>
+3306:3306<br>
 データ格納ディレクトリ指定<br>
-
+空フォルダーならどこでもいい、空出ないとエラーになる。<br>
 
 
 # WorkBenchのショートカットキー
