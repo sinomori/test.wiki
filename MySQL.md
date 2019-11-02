@@ -1,3 +1,15 @@
+# DockerからのMySQL
+環境変数
+MYSQL_DATABASE
+MYSQL_USER
+MYSQL_PASSWORD
+MYSQL_ROOT_PASSWORD
+ポート
+3306
+データ格納ディレクトリ指定
+
+
+
 # WorkBenchのショートカットキー
 https://programmingnavi.com/666/#1SQL
 
