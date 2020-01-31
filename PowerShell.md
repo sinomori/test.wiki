@@ -5,3 +5,5 @@ public static System.Reflection.Assembly Load (string assemblyString);
 https://tech.guitarrapc.com/entry/2014/03/17/042253
 
 PowerShellのデフォルトから.netのアセンブリを追加する方法
+http://blog.powershell-from.jp/?p=248
+
